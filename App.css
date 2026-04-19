@@ -1,0 +1,87 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body { font-family: Arial, sans-serif; background: #f0f4f8; }
+
+.header {
+  background: #1e3a8a;
+  color: white;
+  padding: 20px 30px;
+  text-align: center;
+}
+.header h1 { font-size: 28px; }
+.header p { font-size: 14px; opacity: 0.8; margin-top: 4px; }
+
+.main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.form-container {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  margin-bottom: 24px;
+}
+.form-container h2 { margin-bottom: 16px; color: #1e3a8a; }
+.form-container form { display: flex; gap: 12px; flex-wrap: wrap; }
+
+input[type="text"], input[type="number"] {
+  padding: 10px 14px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  flex: 1;
+  min-width: 150px;
+  outline: none;
+}
+input:focus { border-color: #1e3a8a; }
+
+.btn-add {
+  padding: 10px 20px;
+  background: #1e3a8a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
+.btn-add:hover { background: #2563eb; }
+
+.table-container {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  padding: 24px;
+}
+.table-container h2 { margin-bottom: 16px; color: #1e3a8a; }
+
+table { width: 100%; border-collapse: collapse; }
+th { background: #1e3a8a; color: white; padding: 12px 10px; text-align: left; }
+td { padding: 12px 10px; border-bottom: 1px solid #f0f0f0; font-size: 14px; }
+tr:hover td { background: #f8faff; }
+
+.badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+.pass { background: #d1fae5; color: #065f46; }
+.fail { background: #fee2e2; color: #991b1b; }
+
+.btn-update {
+  margin-left: 8px;
+  padding: 6px 12px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+.btn-update:hover { background: #218838; }
+
+td input[type="number"] { width: 80px; min-width: unset; padding: 6px 8px; }
